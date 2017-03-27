@@ -1,0 +1,1 @@
+Color Eightball is a Unreal Tournament (1999) mutator that replaces the regular rocket launcher with a rocket launcher that shoots randomly colored balls with different effects. Effects include: freeze, fat explosion, redeemer, regular missile, and disintegrate. Available as a regular mutator and as Arena.
