@@ -2,10 +2,10 @@ Color Eightball is a Unreal Tournament (1999) mutator that replaces the regular 
 
 There are 5 random effects that will spawn out of the Color Eightball launcher:
 
-Blue Projectile - This is a blue projectile that just does normal rocket damage.
-Green Projectile - This will disintegrate the victim.
-Gold Projectile - This will cause the victim to increase in fatness until the explode.
-Grey Projectile - This will freeze the victim and leave an ice statue in place.
-Red Projectile - This is a redeemer. 
+* Blue Projectile - This is a blue projectile that just does normal rocket damage.
+* Green Projectile - This will disintegrate the victim.
+* Gold Projectile - This will cause the victim to increase in fatness until the explode.
+* Grey Projectile - This will freeze the victim and leave an ice statue in place.
+* Red Projectile - This is a redeemer. 
 
 There is a menu setting to flag redeemer on and off.
