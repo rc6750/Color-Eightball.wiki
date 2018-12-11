@@ -5,11 +5,18 @@ You can still buy it though!<br/>
 * http://www.gog.com/gamecard/unreal_tournament_goty
 * http://store.steampowered.com/app/13240/
 
-<Br/><br/>
+<br/>
 
 * Extract code to root folder of your Unreal Tournament into a folder called "Rainbow"
+* You will only need the system, models, and textures folders. Everything else is compiled versions or installers.
 * Edit Unreal Tournament.ini and add "EditPackages=Rainbow" under [Editor.EditorEngine]
 * Delete any Rainbow.u file in your system folder
 * Command prompt in system folder
 * Execute command "ucc make"
+* If there are no errors it will dump Rainbow.u and Rainbow.int into the system folder and next time you start the game it will be available as a mutator.
+
+<br/>
+
+* If you want to serve this you will need the following edit
+* If you want to create an installer (like the Color-Eightball.umod included in repo) you will need to use a tool like UMODWizard
 
