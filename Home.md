@@ -76,3 +76,6 @@ Bog_wraith
 
 
 ***
+
+
+Here is instructions on how to compile - https://github.com/rc6750/Color-Eightball/wiki/Compiling
