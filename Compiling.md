@@ -9,7 +9,7 @@ You can still buy it though!<br/>
 
 * Extract code to root folder of your Unreal Tournament into a folder called "Rainbow"
 * You will only need the system, models, and textures folders. Everything else is compiled versions or installers.
-* Edit Unreal Tournament.ini and add "EditPackages=Rainbow" under [Editor.EditorEngine]
+* Edit unrealtournament.ini and add "EditPackages=Rainbow" under [Editor.EditorEngine]
 * Delete any Rainbow.u file in your system folder
 * Command prompt in system folder
 * Execute command "ucc make"
@@ -17,6 +17,6 @@ You can still buy it though!<br/>
 
 <br/>
 
-* If you want to serve this you will need the following edit
+* If you want to serve you have to add the following line to your unrealtournament.ini file under [Engine.GameEngine]:
 * If you want to create an installer (like the Color-Eightball.umod included in repo) you will need to use a tool like UMODWizard
 
