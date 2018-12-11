@@ -24,11 +24,11 @@ some bugs, and many features which never got implemented. Basically, it boils do
 Replace the rocket launcher with another rocket launcher that launches different colored projectiles.
 Oh yeah, it launches the different colors randomly.
 
-Green Projectile  = Disintegration
-Red Projectile    = Redeemer
-White Projectile  = Freeze
-Yellow Projectile = Fat Increment to Explosion
-Blue Projectile   = Regular Rocket Explosion
+* Green Projectile  = Disintegration
+* Red Projectile    = Redeemer
+* White Projectile  = Freeze
+* Yellow Projectile = Fat Increment to Explosion
+* Blue Projectile   = Regular Rocket Explosion
 
 All the same physics apply for the rocket launcher, 6 at a time, etc, etc.
 Play around with it, you will see.
