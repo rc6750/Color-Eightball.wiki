@@ -4,6 +4,7 @@ In order to compile this code you need to follow the following steps.
 You can still buy it though!<br/>
 * http://www.gog.com/gamecard/unreal_tournament_goty
 * http://store.steampowered.com/app/13240/
+* Here is a guide on getting UT 99 up and running on new machines - https://ut99.org/viewtopic.php?f=6&t=12927
 
 <br/>
 
@@ -17,6 +18,6 @@ You can still buy it though!<br/>
 
 <br/>
 
-* If you want to serve you have to add the following line to your unrealtournament.ini file under [Engine.GameEngine]:
+* If you want to serve you have to add the following line to your unrealtournament.ini file under [Engine.GameEngine]: ServerPackages=Rainbow
 * If you want to create an installer (like the Color-Eightball.umod included in repo) you will need to use a tool like UMODWizard
 
