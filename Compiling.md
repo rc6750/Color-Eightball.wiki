@@ -7,17 +7,20 @@ You can still buy it though!<br/>
 * Here is a guide on getting UT 99 up and running on new machines - https://ut99.org/viewtopic.php?f=6&t=12927
 
 <br/>
+ 
 
-* Extract code to root folder of your Unreal Tournament into a folder called "Rainbow"
-* You will only need the system, models, and textures folders. Everything else is compiled versions or installers.
-* Edit unrealtournament.ini and add "EditPackages=Rainbow" under [Editor.EditorEngine]
-* Delete any Rainbow.u file in your system folder
-* Command prompt in system folder
+* Extract code to root folder of your Unreal Tournament into a folder called "Rainbow". Ex: D:\UnrealTournament\Rainbow
+* I will be using D:\UnrealTournament as placehoder - replace with your install path.
+* You will only need the system, models, and textures folders. 
+* Extract the file Rainbow.int into the D:\UnrealTournament\System. Everything else is compiled versions or installers.
+* Edit D:\UnrealTournament\System\unrealtournament.ini and add "EditPackages=Rainbow" under [Editor.EditorEngine]
+* Delete any Rainbow.u file in your D:\UnrealTournament\system folder.
+* Open a command prompt in D:\UnrealTournament\system folder.
 * Execute command "ucc make"
-* If there are no errors it will dump Rainbow.u and Rainbow.int into the system folder and next time you start the game it will be available as a mutator.
+* If there are no errors it will dump Rainbow.u into the system folder and next time you start the game it will be available as a mutator.
 
 <br/>
 
-* If you want to serve you have to add the following line to your unrealtournament.ini file under [Engine.GameEngine]: ServerPackages=Rainbow
+* If you want to serve you have to add the following line to your D:\UnrealTournament\system\unrealtournament.ini file under [Engine.GameEngine]: ServerPackages=Rainbow
 * If you want to create an installer (like the Color-Eightball.umod included in repo) you will need to use a tool like UMODWizard
 
