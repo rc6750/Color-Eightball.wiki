@@ -6,3 +6,5 @@ I will keep track of enhancements and ideas I have here for possible implementat
 * ~~Change disintegrate to have some other effect instead of just disappearing.~~ implemented
 * Rework the randomize rules possibly.
 * Work on more splash effects for the gold, green, and grey projectiles. Perhaps this? BlowUp(HitLocation);
+* New projectile type = shockwave - no damage but pushes everything away
+* New projectile type = lava
