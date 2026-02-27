@@ -1,10 +1,22 @@
 In order to compile this code you need to follow the following steps.
 
 **You must own and have installed Unreal Tournament (1999)**<br/>
-You can still buy it though!<br/>
-* http://www.gog.com/gamecard/unreal_tournament_goty
-* http://store.steampowered.com/app/13240/
+
+Fun fact - you cannot still buy it. Please check out the following locations for information:<br/>
+* https://github.com/OldUnreal/UnrealTournamentPatches - Old Unreal Patch Repository
+* https://www.oldunreal.com/ - Old Unreal
+* https://ut99.org/ - UT99.org
+* https://unrealarchive.org/unreal-tournament/index.html
+* https://planetunreal.gamespy.com/index.html
+* https://discord.com/invite/unrealtournament
+
+~~You can still buy it though!<br/>~~
+* ~~http://www.gog.com/gamecard/unreal_tournament_goty~~
+* ~~http://store.steampowered.com/app/13240/~~
+
 * Here is a guide on getting UT 99 up and running on new machines - https://ut99.org/viewtopic.php?f=6&t=12927
+
+Make sure to check out the Old Unreal site and repository as well as the Discord server. 
 
 <br/>
  
