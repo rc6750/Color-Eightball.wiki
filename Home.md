@@ -1,15 +1,17 @@
 Color Eightball (or Rainbow Launcher) is an Unreal Tournament (1999) mutator that replaces the regular rocket launcher with a rocket launcher that shoots randomly colored balls with different effects. Effects include: freeze, fat explosion, redeemer, regular missile, and disintegrate. Available as a regular mutator and as Arena.
 
-There are 5 random effects that will spawn out of the Color Eightball launcher:
+There are 6 random effects that will spawn out of the Color Eightball launcher:
 
 * Blue Projectile - This is a blue projectile that just does normal rocket damage.
-* Green Projectile - This will disintegrate the victim.
-* Gold Projectile - This will cause the victim to increase in fatness until the explode.
-* Grey Projectile - This will freeze the victim and leave an ice statue in place.
+* Green Projectile - This will disintegrate the victim and spawn goo.
+* Gold Projectile - This will cause the victim to increase in fatness until they explode.
+* White Projectile - This will freeze the victim and leave an ice statue in place.
 * Red Projectile - This is a redeemer. 
+* Lava Projectile - This shoots a lava ball that spawns lava splash.
 
 There is a menu setting to flag redeemer on and off.
 
+It has been over 25 years since I first created this so I THINK the idea behind the name "Color Eightball" is that I was playing with the term Magic Eightball with different random messages, but in this case the messages are colored balls of death. At some point, I also called it the Rainbow Launcher so this name is also mixed into the code and in fact the package is called Rainbow.u.
 
 ***
 
