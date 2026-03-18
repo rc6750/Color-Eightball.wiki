@@ -1,22 +1,31 @@
-Color Eightball (or Rainbow Launcher) is an Unreal Tournament (1999) mutator that replaces the regular rocket launcher with a rocket launcher that shoots randomly colored balls with different effects. Effects include: freeze, fat explosion, redeemer, regular missile, and disintegrate. Available as a regular mutator and as Arena.
+Color Eightball (or Rainbow Launcher) is an Unreal Tournament (1999) mutator that replaces the regular rocket launcher with a rocket launcher that shoots randomly colored balls with different effects. Available as a regular mutator and as Arena.
 
-There are 6 random effects that will spawn out of the Color Eightball launcher:
+There are 9 random effects that will spawn out of the Color Eightball launcher:
 
-* Blue Projectile - This is a blue projectile that just does normal rocket damage.
-* Green Projectile - This will disintegrate the victim and spawn goo.
-* Gold Projectile - This will cause the victim to increase in fatness until they explode.
-* White Projectile - This will freeze the victim and leave an ice statue in place.
-* Red Projectile - This is a redeemer. 
-* Lava Projectile - This shoots a lava ball that spawns lava splash.
+* Blue Projectile - This projectile just does normal rocket damage.
+* Green Projectile - This projectile will disintegrate the victim and spawn goo.
+* Yellow Projectile - This projectile will cause the victim to increase in fatness until they explode.
+* White Projectile - This projectile will freeze the victim and leave an ice statue in place.
+* Red Projectile - This projectile is a redeemer from the game. 
+* Purple Projectile - This projectile is a redeemer shockwave with no damage - pushes players around.
+* Lava Projectile - This projectile is a lava ball that spawns lava splash.
+* Teleport Projectile - This projectile will teleport you to a random location in the map.
+* Black Hole Projectile - This will launch and spawn a black hole for pure chaos. 
 
-There is a menu setting to flag redeemer on and off.
+
+There is a mutator menu setting to flag redeemer on and off.
+
+<img width="584" height="416" alt="image" src="https://github.com/user-attachments/assets/6ca29922-5046-49b8-b1d0-b549901a8abd" />
+
+
+***
 
 It has been over 25 years since I first created this so I THINK the idea behind the name "Color Eightball" is that I was playing with the term Magic Eightball with different random messages, but in this case the messages are colored balls of death. At some point, I also called it the Rainbow Launcher so this name is also mixed into the code and in fact the package is called Rainbow.u.
 
 ***
 
 
-**Below is the final text file that was included with the final UMOD installer:**
+**Below is the final text file that was included with the final UMOD installer from 2000:**
 
 This is the color_eightball read me file. 
 
